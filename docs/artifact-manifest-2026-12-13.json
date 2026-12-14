@@ -1,0 +1,12 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Hydrogen_Research_Stack",
+  "default_branch_commit_before_reconciliation": "3ef6f13115cc4888789543f41578f1ce75bda334",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
